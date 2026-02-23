@@ -7,17 +7,41 @@
 
   <link rel="stylesheet" href="css/style.css">
 
+  <!-- jquery -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" defer></script>
+  
+  <!-- Swiper CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/8.3.1/swiper-bundle.css">
+  
+  <!-- Swiper JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/8.3.1/swiper-bundle.min.js"></script>
+  
+  <!-- 내 스크립트 -->
   <script src="js/script.js" defer></script>
 
   <!-- font : playfair display -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+
+  <!-- font : nanum-barun-pen -->
+  <link href="https://hangeul.pstatic.net/hangeul_static/css/nanum-barun-pen.css" rel="stylesheet">
+
+  <!-- font : Dancing Script -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet">
+
+  <!-- font - Sorts Mill Goudy -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sorts+Mill+Goudy:ital@0;1&display=swap" rel="stylesheet">
+
+
 </head>
 <body>
   <div class="sec sec01">
-    <img src="image/sec01/banner.png" alt="banner">
+
     <header>
       <a href="#">
         <img src="image/sec01/logo.png" alt="logo">
@@ -33,38 +57,103 @@
           <li>
             <a href="#">SOCIETY</a></li>
           <li>
-            <a href="#">EVENT & NOTICE</a></li>
+            <a href="#">NOTICE</a></li>
           <li>
             <a href="#">E-SHOP</a></li>
         </ul>
       </nav>
     </header>
-    <div class="con">
-      <div class="text-box">
-        <p>
-          Crafted Coffee, Refined Moments.
-        </p>
-        <h1>
-          맛의 깊이와 서비스의 정성으로 <br>
-          언제나 돌아오고 싶은 공간을 만듭니다
-        </h1>
+
+    <div class="swiper heroSwiper">
+      <div class="swiper-wrapper">
+
+        <!-- Slide 1 -->
+         <div class="swiper-slide" style="background-image: url('image/sec01/banner1.png');">
+          <div class="con">
+            <div class="left suit20 reveal" data-delay="120">
+              유기농 우유와 신선한 재료, <br>
+              기본을 지키는 선택이 한 잔의 품질을 완성합니다. <br>
+              폴 바셋의 시그니처 메뉴 지금 만나보세요.
+            </div>
+            <div class="right">
+              <div class="subtitle">Signature</div>
+              <div class="title">CAFE LATTE</div>
+            </div>
+          </div>
+         </div>
+
+         <!-- Slide 2 -->
+         <div class="swiper-slide" style="background-image: url('image/sec01/banner2.png');">
+          <div class="con">
+            <div class="left suit20 reveal" data-delay="120">
+              신선한 재료로 완성한 베이커리 메뉴 <br>
+              간결한 조합 속에 균형 잡힌 맛을 담았습니다. <br>
+              폴 바셋의 새로운 선택 경험해 보세요.
+            </div>
+            <div class="right">
+              <div class="subtitle">New</div>
+              <div class="title">BAKERY MENU</div>
+            </div>
+          </div>
+         </div>
+
+          <!-- Slide 3 -->
+         <div class="swiper-slide" style="background-image: url('image/sec01/banner3.png');">
+          <div class="con">
+            <div class="left suit20 reveal" data-delay="120">
+              부드러운 온기와 달콤한 풍미가 어우러진 한 잔 <br>
+              폴 바셋이 제안하는 겨울 음료입니다. <br>
+              차분한 겨울의 순간을 폴 바셋과 즐겨보세요.
+            </div>
+            <div class="right">
+              <div class="subtitle">Warm & Sweet</div>
+              <div class="title">WINTER MOMENT</div>
+            </div>
+          </div>
+         </div>
+
       </div>
+
+      <div class="swiper-pagination"></div>
     </div>
+   
   </div>
 
   <div class="sec sec02">
-    <h2>Best Menu</h2>
+    <div class="con">
+      <div class="txt reveal-sec02">
+        <div class="subtitle">
+          폴 바셋은 품질과 타협하지 않습니다.
+        </div>
+
+        <div class="suit20">
+          한 잔의 완벽한 커피는 우연이 아니라 기준에서 시작됩니다. <br>
+          폴 바셋은 Seed to Cup 원칙 아래 <br>
+          생두 선정부터 운송, 보관, 로스팅, 추출까지 모든 과정을 철저히 관리합니다. <br>
+          매 순간 동일한 품질로, 가장 신선한 커피 경험을 제공합니다.
+        </div>
+
+        <a href="#" class="more">Brand Story</a>
+      </div>
+
+      <img src="image/sec02/crown.png" alt="crown">
+
+    </div>
+  </div>
+
+  <div class="sec sec03">
+    <div class="title">Best Menu</div>
 
     <nav class="tab-box category">
       <ul>
         <li>
-          <a href="#" class="tab_list active" data-tab="coffee">COFFEE</a>
+          <a href="#" class="tab_list suit24 active" data-tab="coffee">COFFEE</a>
         </li>
         <li>
-          <a href="#" class="tab_list" data-tab="beverage">BEVERAGE</a>
+          <a href="#" class="tab_list suit24" data-tab="beverage">BEVERAGE</a>
         </li>
         <li>
-          <a href="#" class="tab_list" data-tab="food">FOOD</a>
+          <a href="#" class="tab_list suit24" data-tab="food">FOOD</a>
         </li>
       </ul>
     </nav>
@@ -74,31 +163,31 @@
       <nav class="menu">
         <ul>
           <li>
-            <img src="image/sec02/coffee1.png" alt="coffee">
+            <img src="image/sec03/coffee1.png" alt="coffee">
             <div class="text">
-              <h4>아이스 룽고</h4>
-              <p>진한 바디감의 클래식 에스프레소</p>
+              <div class="suit20">아이스 룽고</div>
+              <div class="suit16">진한 바디감의 클래식 에스프레소<div>
             </div>
           </li>
           <li>
-            <img src="image/sec02/coffee2.png" alt="coffee">
+            <img src="image/sec03/coffee2.png" alt="coffee">
             <div class="text">
-              <h4>아이스 카페 라떼</h4>
-              <p>부드러운 우유의 깊은 풍미가 조화로운 라떼</p>
+              <div class="suit20">아이스 카페 라떼</div>
+              <div class="suit16">부드러운 우유의 깊은 풍미가 조화로운 라떼<div>
             </div>
           </li>
           <li>
-            <img src="image/sec02/coffee3.png" alt="coffee">
+            <img src="image/sec03/coffee3.png" alt="coffee">
             <div class="text">
-              <h4>아이스크림 카페 라떼</h4>
-              <p>폴바셋 시그니처 소프트 아이스크림 라떼</p>
+              <div class="suit20">아이스크림 카페 라떼</div>
+              <div class="suit16">폴바셋 시그니처 소프트 아이스크림 라떼<div>
             </div>
           </li>
           <li>
-            <img src="image/sec02/coffee4.png" alt="coffee">
+            <img src="image/sec03/coffee4.png" alt="coffee">
             <div class="text">
-              <h4>아이스 디카페인 아메리카노</h4>
-              <p>카페인의 부담 없이 즐기는 원두 본연의 맛</p>
+              <div class="suit20">아이스 디카페인 아메리카노</div>
+              <div class="suit16">카페인의 부담 없이 즐기는 원두 본연의 맛<div>
             </div>
           </li>
         </ul>
@@ -110,31 +199,31 @@
       <nav class="menu">
         <ul>
           <li>
-            <img src="image/sec02/beverage1.png" alt="coffee">
+            <img src="image/sec03/beverage1.png" alt="coffee">
             <div class="text">
-              <h4>망고 파인애플 프라페</h4>
-              <p>달콤, 상큼한 시원한 과일 프라페</p>
+              <div class="suit20">망고 파인애플 프라페</div>
+              <div class="suit16">달콤, 상큼한 시원한 과일 프라페<div>
             </div>
           </li>
           <li>
-            <img src="image/sec02/beverage2.png" alt="coffee">
+            <img src="image/sec03/beverage2.png" alt="coffee">
             <div class="text">
-              <h4>더블 초콜릿 프라페</h4>
-              <p>진한 초콜릿과 우유의 풍미가 만난 프라페</p>
+              <div class="suit20">더블 초콜릿 프라페</div>
+              <div class="suit16">진한 초콜릿과 우유의 풍미가 만난 프라페<div>
             </div>
           </li>
           <li>
-            <img src="image/sec02/beverage3.png" alt="coffee">
+            <img src="image/sec03/beverage3.png" alt="coffee">
             <div class="text">
-              <h4>아이스크림 카페 라떼</h4>
-              <p>100% 유기농 제주 말차로 쌉싸름한 프라페</p>
+              <div class="suit20">아이스크림 카페 라떼</div>
+              <div class="suit16">100% 유기농 제주 말차로 쌉싸름한 프라페<div>
             </div>
           </li>
           <li>
-            <img src="image/sec02/beverage4.png" alt="coffee">
+            <img src="image/sec03/beverage4.png" alt="coffee">
             <div class="text">
-              <h4>소잘 설향딸기 우유</h4>
-              <p>달콤한 딸기청을 더한 딸기 우유</p>
+              <div class="suit20">소잘 설향딸기 우유</div>
+              <div class="suit16">달콤한 딸기청을 더한 딸기 우유<div>
             </div>
           </li>
         </ul>
@@ -146,31 +235,31 @@
       <nav class="menu">
         <ul>
           <li>
-            <img src="image/sec02/food1.png" alt="coffee">
+            <img src="image/sec03/food1.png" alt="coffee">
             <div class="text">
-              <h4>플레인 스콘</h4>
-              <p>버터 풍미가 깊은 플레인 스콘</p>
+              <div class="suit20">플레인 스콘</div>
+              <div class="suit16">버터 풍미가 깊은 플레인 스콘<div>
             </div>
           </li>
           <li>
-            <img src="image/sec02/food2.png" alt="coffee">
+            <img src="image/sec03/food2.png" alt="coffee">
             <div class="text">
-              <h4>레몬 얼그레이 스콘</h4>
-              <p>얼그레이 풍미와 레몬 글레이즈가 어우러진 스콘</p>
+              <div class="suit20">레몬 얼그레이 스콘</div>
+              <div class="suit16">얼그레이 풍미와 레몬 글레이즈가 어우러진 스콘<div>
             </div>
           </li>
           <li>
-            <img src="image/sec02/food3.png" alt="coffee">
+            <img src="image/sec03/food3.png" alt="coffee">
             <div class="text">
-              <h4>나타 오리지널</h4>
-              <p>달콤한 커스터드 크림이 듬뿍 들어간 타르트</p>
+              <div class="suit20">나타 오리지널</div>
+              <div class="suit16">달콤한 커스터드 크림이 듬뿍 들어간 타르트<div>
             </div>
           </li>
           <li>
-            <img src="image/sec02/food4.png" alt="coffee">
+            <img src="image/sec03/food4.png" alt="coffee">
             <div class="text">
-              <h4>나타 초콜릿</h4>
-              <p>초콜릿 필링과 커스터드 크림이 어우러지는 타르트</p>
+              <div class="suit20">나타 초콜릿</div>
+              <div class="suit16">초콜릿 필링과 커스터드 크림이 어우러지는 타르트<div>
             </div>
           </li>
         </ul>
@@ -178,15 +267,361 @@
     </div>
   </div>
 
-  <div class="sec sec03">
-    <div class="title">
-      <h2>ORGANIC</h2>
-      <h1>Ice Cream Signature</h1>
+  <div class="sec sec04">
+    <div class="text-box">
+      <div class="title50">ORGANIC</div>
+      <div class="title">Ice Cream Signature</div>
+    </div>
+
+    <div class="slide">
+      <div class="ice_view swiper">
+        <ul class="ice_track swiper-wrapper">
+          <li class="ice_item strawberry swiper-slide">
+            <div class="ice_card">
+
+              <!-- txt 부분 -->
+              <div class="txt">
+                <h3>strawberry</h3>
+                <p>
+                  상하목장 유기농 원유 본연의 고소함과 <br>
+                  딸기의 상큼함을 담은 설향 딸기 아이스크림
+                </p>
+                <a href="#" class="btn_viewmore">
+                  view detail
+                </a>
+              </div>
+
+              <!-- img 부분 -->
+               <div class="img_box_1">
+                <img src="image/sec04/straw.png" alt="straw">
+               </div>
+              <div class="img_box_2">
+                <img src="image/sec04/icecream_straw.png" alt="icecream">
+              </div>
+
+            </div>
+          </li>
+
+          <li class="ice_item matcha swiper-slide">
+            <div class="ice_card">
+
+              <!-- txt 부분 -->
+              <div class="txt">
+                <h3>matcha</h3>
+                <p>
+                  진한 말차 풍미를 온전히 느낄 수 있는 <br>
+                  오리지널 말차 아이스크림
+                </p>
+                <a href="#" class="btn_viewmore">
+                  view detail
+                </a>
+              </div>
+
+              <!-- img 부분 -->
+               <div class="img_box_1">
+                <img src="image/sec04/matcha.png" alt="straw">
+               </div>
+              <div class="img_box_2">
+                <img src="image/sec04/icecream_matcha.png" alt="icecream">
+              </div>
+
+            </div>
+          </li>
+
+          <li class="ice_item milk swiper-slide">
+            <div class="ice_card">
+
+              <!-- txt 부분 -->
+              <div class="txt">
+                <h3>milk</h3>
+                <p>
+                  우유 본연의 담백하고 산뜻한 맛을 담은  <br>
+                  상하목장 우유 아이스크림
+                </p>
+                <a href="#" class="btn_viewmore">
+                  view detail
+                </a>
+              </div>
+
+              <!-- img 부분 -->
+               <div class="img_box_1">
+                <img src="image/sec04/milk.png" alt="straw">
+               </div>
+              <div class="img_box_2">
+                <img src="image/sec04/icecream_milk.png" alt="icecream">
+              </div>
+
+            </div>
+          </li>
+
+          <li class="ice_item choco swiper-slide">
+            <div class="ice_card">
+
+              <!-- txt 부분 -->
+              <div class="txt">
+                <h3>chocolate</h3>
+                <p>
+                  상하목장 유기농 원유의 부드러움에 <br>
+                  진한 초콜릿의 달콤함이 더해진 초콜릿 아이스크림
+                </p>
+                <a href="#" class="btn_viewmore">
+                  view detail
+                </a>
+              </div>
+
+              <!-- img 부분 -->
+               <div class="img_box_1">
+                <img src="image/sec04/choco.png" alt="straw">
+               </div>
+              <div class="img_box_2">
+                <img src="image/sec04/icecream_choco.png" alt="icecream">
+              </div>
+
+            </div>
+          </li>
+        </ul>
+
+        <div class="swiper-pagination"></div>
+      </div>
+      
+    </div>
+   
+  </div>
+
+  <div class="sec sec05">
+    <div class="left">
+
+      <div class="logo-box">
+        <div class="img-box">
+          <img src="image/sec05/logo.png" alt="">
+        </div>
+        <div class="title">
+          BTAND <br>
+          PRINCIPLES
+        </div>
+      </div>
+
+      <div class="suit16">
+        최고의 맛은 정직한 재료에서 시작된다는 믿음 아래, <br>
+        생두 선정부터 로스팅, 그리고 매장에서 완성되는 순간까지 <br>
+        보이지 않는 모든 과정에 기준을 세우고 지켜갑니다.
+      </div>
+
+      <a href="#" class="more">
+        view detail →
+      </a>
+    </div>
+
+    <div class="right">
+
+      <div class="con con1">
+
+        <div class="icon">
+          <img src="image/sec05/icon1.png" alt="icon">
+        </div>
+
+        <div class="text-box">
+          <div class="subtitle">
+            원두를 대하는 기준
+          </div>
+          <div class="suit16">
+            커피의 품질은 시작부터 결정된다는 믿음 <br><br>
+            폴 바셋은 커피의 시작인 생두부터 타협하지 않습니다. <br>
+            산지의 환경과 품질을 고려한 원두 선정, <br>
+            신선도를 지키기 위한 운송과 보관까지 <br>
+            커피의 출발점을 가장 엄격하게 관리합니다.
+          </div>
+        </div>
+
+      </div>
+
+      <div class="con con2">
+
+        <div class="icon">
+          <img src="image/sec05/icon2.png" alt="icon">
+        </div>
+
+        <div class="text-box">
+          <div class="subtitle">
+            맛을 완성하는 기술
+          </div>
+          <div class="suit16">
+            균형 잡힌 맛을 위해 반복 검증과 테스트 <br><br>
+            한 잔의 완벽한 맛을 위해 <br>
+            폴 바셋은 로스팅과 추출 전 과정을 체계적으로 관리합니다. <br>
+            원두의 개성을 살리는 로스팅과 최적의 레시피를 찾기 위한 <br>
+            반복적인 테스트를 통해 언제나 동일한 품질을 유지합니다.
+          </div>
+        </div>
+
+      </div>
+
+      <div class="con con3">
+
+        <div class="icon">
+          <img src="image/sec05/icon3.png" alt="icon">
+        </div>
+
+        <div class="text-box">
+          <div class="subtitle">
+            매장에서 지켜지는 약속
+          </div>
+          <div class="suit16">
+            최종 품질은 사람에게서 완성됩니다. <br><br>
+            모든 매장에서 같은 기준의 커피를 제공하기 위해 <br>
+            폴 바셋은 바리스타 교육과 매장 운영 전반을 관리합니다. <br>
+            숙련된 바리스타의 손을 거쳐 <br>
+            언제 어디서나 신뢰할 수 있는 한 잔을 완성합니다.
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+  <div class="sec sec06">
+    <div class="con">
+      <div class="overlay"></div>
+
+      <div class="txt">
+        <div class="subtitle">
+          <img src="image/sec06/logo.png" alt="logo">
+          with PAUL BASSETT
+        </div>
+
+        <div class="suit20">함께 커피의 가치를 빚어갈 Paul Bassett 파트너를 기다립니다.</div>
+      </div>
+
+      <a href="#" class="more">파트너 상담 신청하기</a>
+
     </div>
   </div>
 
-  <div class="sec sec04">
-
+  <div class="sec sec07">
+    <div class="title">
+      Event
+    </div>
+    <ul class="event-list">
+      <li>
+        <a href="#">
+          <div class="suit20">1월 1일 ~ 2월 28일</div>
+          <div class="suit24">
+            매주 금요일 <span>DT데이</span>! <br>
+            30% 할인 혜택
+          </div>
+          <div class="img-box">
+            <img src="image/sec07/event1.png" alt="ev1">
+          </div>
+          <div class="more-box">
+            <div class="more">
+              view detail
+            </div>
+          </div>
+        </a>
+      </li>
+      <li>
+        <a href="#">
+          <div class="suit20">2월 1일 ~ 2월 28일</div>
+          <div class="suit24">
+            <span>5만원 이상 자동충전</span>시, <br>
+            1+1 쿠폰 증정
+          </div>
+          <div class="img-box">
+            <img src="image/sec07/event2.png" alt="ev1">
+          </div>
+          <div class="more-box">
+            <div class="more">
+              view detail
+            </div>
+          </div>
+        </a>
+      </li>
+      <li>
+        <a href="#">
+          <div class="suit20">2월 5일 ~ 2월 18일</div>
+          <div class="suit24">
+            <span>모바일 Gift-Card </span>선물 시, <br>
+            누적금액 3만원당 카페라떼 쿠폰 증정
+          </div>
+          <div class="img-box">
+            <img src="image/sec07/event3.png" alt="ev1">
+          </div>
+          <div class="more-box">
+            <div class="more">
+              view detail
+            </div>
+          </div>
+        </a>
+      </li>
+    </ul>
   </div>
+
+  <div class="sec sec08">
+    <div class="left">
+       
+      <div class="suit24">
+        내주변 가까운 폴 바셋 매장을 찾아보세요
+      </div>
+      <div class="more">
+        <img src="image/sec08/icon1.png" alt="icon">
+        <div class="suit20">
+          매장 찾기
+        </div>
+      </div>
+    </div>
+    <div class="right">
+      <div class="suit24">
+        빠르고 편리한 APP 다운로드 해보세요
+      </div>
+      <div class="more">
+        <img src="image/sec08/icon2.png" alt="icon">
+        <div class="suit20">
+          다운로드
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="sec sec09">
+    <footer>
+
+      <div class="left">
+        <img src="image/sec09/logo.png" alt="logo">
+        <div class="shortcut">
+          <a href="#" class="suit16">개인정보 처리방침</a>
+          <a href="#" class="suit16">신규입점안내</a>
+          <a href="#" class="suit16">이용약관</a>
+          <a href="#" class="suit16">고객센터</a>
+          <a href="#" class="suit16">사이트맵</a>
+        </div>
+        <div class="copy">
+          © 2025 PAUL. All rights reserved.
+        </div>
+      </div>
+
+      <div class="right">
+        <div class="shortcut">
+          <a href="#" class="suit24">SPECIAL BENEFIT</a>
+          <a href="#" class="suit24">E - SHOP</a>
+          <a href="#" class="suit24">FIND A STORE</a>
+        </div>
+        <div class="sns">
+          <a href="#">
+            <img src="image/sec09/sns1.png" alt="sns">
+          </a>
+          <a href="#">
+            <img src="image/sec09/sns2.png" alt="sns">
+          </a>
+          <a href="#">
+            <img src="image/sec09/sns3.png" alt="sns">
+          </a>
+          <a href="#">
+            <img src="image/sec09/sns4.png" alt="sns">
+          </a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
 </body>
 </html>
