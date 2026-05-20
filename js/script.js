@@ -187,3 +187,19 @@ document.addEventListener("DOMContentLoaded", () => {
 
   cons.forEach((el) => observer.observe(el));
 });
+
+// sec08 위에서 아래로
+document.querySelectorAll(".sec08 .more").forEach(btn => {
+  btn.addEventListener("mouseenter", () => {
+    btn.closest(".left, .right")
+       .querySelectorAll(".img-box img")
+       .forEach(img => img.classList.add("is-show"));
+  });
+
+  btn.addEventListener("mouseleave", () => {
+    btn.closest(".left, .right")
+       .querySelectorAll(".img-box img")
+       .forEach(img => img.classList.remove("is-show"));
+  });
+});
+
