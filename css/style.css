@@ -507,9 +507,20 @@ position: relative;
   display: flex;
 }
 
-.sec03 .pr_box > .menu > ul {
+/* sec03 - PC에서는 스와이퍼처럼 안 보이고 기존 4열 유지 */
+.sec03 .menu {
+  width: 100%;
+  overflow: visible;
+}
+
+.sec03 .menu .swiper-wrapper {
   display: flex;
   gap: 40px;
+}
+
+.sec03 .menu .swiper-slide {
+  width: auto;
+  flex-shrink: 1;
 }
 
 .sec03 .pr_box > .menu > ul > li {
@@ -1263,18 +1274,52 @@ left: 0;
     gap: 20px;
   }
 
+  .sec03 .category {
+    width: 100%;
+  }
+
+  .sec03 .menu {
+    width: 100%;
+    overflow: hidden;
+  }
+
+  .sec03 .pr_box {
+    width: 100%;
+    overflow: hidden;
+    padding-top: 20px;
+  }
+
+  .sec03 .pr_box .menu > ul {
+    gap: 0;
+  }
+
+  .sec03 .pr_box .menu > ul > li {
+    flex-shrink: 0;
+    gap: 30px;
+    align-items: center;
+  }
+
+  .sec03 > .pr_box .text {
+    gap: 2px;
+  }
+  
+
+  .sec03 .category > ul {
+    justify-content: center;
+  }
+
   .sec03 .category > ul > li > a  {
     padding: 12px 50px;
   }
- 
-  .sec03 .pr_box .menu > ul > li {
-    width: 338px;
-  }
+
 
   .sec03 .pr_box .menu > ul > li > img {
-    border: 1px solid red;
-    width: 80%;
-    height: 80%;
+    width: 70%;
+    height: 70%;
+  }
+
+  .sec03 .pr_box.active {
+    display: block;
   }
 
   .sec04 {
@@ -1328,8 +1373,7 @@ left: 0;
   .sec05 {
     padding: 0 40px 80px;
     flex-direction: column;
-    gap: 0;
-    overflow: visible;
+    gap: 0
   }
 
   .sec05 .left {
@@ -1337,9 +1381,7 @@ left: 0;
     text-align: center;
 
 
-    position: sticky;
-    top: 80px;
-    z-index: 3;
+    position: static;
 
     padding: 80px 0 36px;
     background-color: #FBF9F6;
@@ -1381,8 +1423,11 @@ left: 0;
 
     height: auto;
     padding: 50px 0;
-    min-height: 520px;
+    min-height: 400px;
     box-sizing: border-box;
+    border: none;
+    background-color: #F5F0EA;
+    border-radius: 20px;
   }
 
   .sec05 .right .con .icon > img {
@@ -1392,9 +1437,182 @@ left: 0;
   .sec05 .right .text-box {
     text-align: center;
   }
+  
 
   .sec05 .right .con .text-box .suit16 {
     line-height: 20px;
   }
 
+  .sec05 .right .swiper-pagination {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    transform: translateY(-20px);
+  }
+
+  .sec05 .swiper-pagination-bullet {
+    width: 8px;
+    height: 8px;
+    margin: 0 !important;
+    opacity: 1;
+    background-color: rgba(0, 0, 0, 0.2);
+  }
+
+  .sec05 .swiper-pagination-bullet-active {
+    border-radius: 999px;
+    background-color: #E80A4D;
+  }
+
+  .sec06 {
+    padding: 80px 0;
+  }
+
+  .sec06 .con {
+    padding: 50px 0;
+  }
+
+  .sec06 .txt {
+    gap: 15px;
+  }
+
+  .sec06 .txt .subtite {
+    gap: 5px;
+  }
+
+  .sec06 .txt .subtitle img {
+    height: 30px;
+  }
+
+  .sec06 .more {
+    font-size: 12px;
+    padding: 12px 15px;
+  }
+
+  .sec07 {
+    padding: 80px 20px;
+    gap: 20px;
+  }
+
+  .sec07 .title {
+    padding-bottom: 10px;
+  }
+
+  .sec07 > .event-list {
+    gap: 12px;
+    width: 100%;
+  }
+
+  .sec07 > .event-list > li {
+    flex-grow: 1; flex-basis: 0;
+  }
+
+  .sec07 > .event-list > li > a {
+    padding: 25px 20px;
+    height: auto;
+    gap: 10px;
+    border-radius: 15px;
+  }
+
+  .sec07 .suit20 {
+    font-size: 11px;
+  }
+
+  .sec07 .suit24 {
+    font-size: 12px;
+  }
+
+  .sec07 .img-box img {
+    height: 100px;
+  }
+
+  .sec07 .more-box {
+    height: 50px;
+  }
+
+  .sec07 .more-box .more {
+    opacity: 1;
+    font-size: 10px;
+    padding: 10px 15px;
+    transform: translateY(0);
+  }
+
+  .sec08 {
+    padding: 80px 0;
+  }
+
+  .sec08 .left,
+  .sec08 .right {
+    height: 207px;
+  }
+
+  .sec08 .left .con,
+  .sec08 .right .con {
+   gap: 40px;
+  }
+
+  .sec08 > .left > .con > .suit24, 
+  .sec08 > .right > .con > .suit24 {
+    font-size: 14px;
+    font-weight: 500;
+  }
+
+  .sec08 .more {
+    padding: 5px 15px;
+    gap: 10px;
+  }
+
+  .sec08 .con .more .suit20 {
+    font-size: 12px;
+  }
+
+  .sec08 .con .more img {
+    width: 10px;
+    height: 10px;
+  }
+
+  .sec08 .left .img-box img {
+    height: 40.5px;
+  }
+
+  .sec08 .right .img-box img {
+    width: 150px;
+  }
+
+  .sec09 {
+    padding: 80px 20px 0 20px;
+  }
+
+  .sec09 footer {
+    padding: 50px 40px;
+    border-radius: 50px 50px 0 0;
+  }
+
+  .sec09 footer .left {
+    gap: 20px;
+  }
+
+  .sec09 footer .left img {
+    width: 140px;
+    padding-bottom: 80px;
+  }
+
+  .sec09 footer .left .shortcut {
+    gap: 10px;
+  }
+
+  .sec09 footer .left .copy {
+    font-size: 10px;
+  }
+
+  .sec09 .suit24 {
+    font-size: 16px;
+  }
+
+  .sec09 .right .sns img {
+    width: 20px;
+  }
+
+  .sec09 .suit16 {
+    font-size: 12px;
+  }
 }

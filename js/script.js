@@ -122,18 +122,62 @@ window.addEventListener("scroll", () => {
   }
 });
 
-// tab메뉴 구현
+// sec03 -tab메뉴 구현
 $(".tab_list").click(function(e){
- e.preventDefault();
-// 클릭한 data-tab의 값 tabName에 대입
- let tabName = $(this).data("tab");
- $(".tab_list").removeClass("active");
- $(this).addClass('active');
- $(".pr_box").removeClass('active');
- $("#" + tabName).addClass("active");
+  e.preventDefault();
+
+  let tabName = $(this).data("tab");
+
+  $(".tab_list").removeClass("active");
+  $(this).addClass("active");
+
+  $(".sec03 .pr_box").removeClass("active");
+  $("#" + tabName).addClass("active");
+
+  const activeSwiper = $("#" + tabName).find(".menu.swiper")[0];
+
+  setTimeout(function(){
+    if (activeSwiper && activeSwiper.swiper) {
+      activeSwiper.swiper.update();
+      activeSwiper.swiper.slideTo(0, 0);
+    }
+  }, 50);
 });
 
-// slide 구현
+// sec03 - 모바일 스와이퍼
+let sec03Swiper = [];
+
+$(window).on("load", function () {
+  initSec03Swiper();
+});
+
+function initSec03Swiper() {
+  const isTablet = window.innerWidth <= 768;
+
+  $(".sec03 .menu.swiper").each(function(index, el) {
+    if (isTablet) {
+      if (!el.swiper) {
+        sec03Swiper[index] = new Swiper(el, {
+          slidesPerView: 2,
+          spaceBetween: 12,
+          speed: 500,
+          observer: true,
+          observeParents: true,
+        });
+      } else {
+        el.swiper.update();
+      }
+    } else {
+      if (el.swiper) {
+        el.swiper.destroy(true, true);
+      }
+    }
+  });
+}
+
+$(window).on("resize", initSec03Swiper);
+
+// sec04 - slide 구현
 $(function(){
   const swiper = new Swiper(".sec04 .ice_view.swiper", {
     centeredSlides: true,
@@ -151,7 +195,7 @@ $(function(){
   });
 });
 
-// sticky부분 자연스럽게(active에만 효과주기) 
+// sec05 - sticky부분 자연스럽게(active에만 효과주기) 
 document.addEventListener("DOMContentLoaded", () => {
   // html 전부 그려진 다음 이 코드 실행하겠다
   const cons = Array.from(document.querySelectorAll(".sec05 .right .con"));
@@ -187,6 +231,37 @@ document.addEventListener("DOMContentLoaded", () => {
 
   cons.forEach((el) => observer.observe(el));
 });
+
+// sec05 - 테블릿 스와이퍼
+// sec05 - tablet/mobile swiper
+let sec05Swiper = null;
+
+function initSec05Swiper() {
+  const isTablet = window.innerWidth <= 768;
+
+  if (isTablet && !sec05Swiper) {
+    sec05Swiper = new Swiper(".sec05 .right.swiper", {
+      slidesPerView: 1,
+      spaceBetween: 30,
+      speed: 500,
+      grabCursor: true,
+      allowTouchMove: true,
+
+      pagination: {
+      el: ".sec05 .swiper-pagination",
+      clickable: true,
+      }
+    });
+  }
+
+  if (!isTablet && sec05Swiper) {
+    sec05Swiper.destroy(true, true);
+    sec05Swiper = null;
+  }
+}
+
+window.addEventListener("load", initSec05Swiper);
+window.addEventListener("resize", initSec05Swiper);
 
 // sec08 위에서 아래로
 document.querySelectorAll(".sec08 .more").forEach(btn => {
