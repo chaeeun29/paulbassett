@@ -1,4 +1,4 @@
-// sec01 헤더 스크롤 효과
+// sec01 - 헤더 스크롤 효과
 (() => {
   const headerEl = document.querySelector(".sec01 header");
   const heroSection = document.querySelector(".sec01");
@@ -110,6 +110,27 @@ function hideAllText(slides) {
   });
 }
 
+// sec01 - 태블릿 메뉴
+(() => {
+  const menuBtn = document.querySelector(".tablet-menu-btn");
+  const tabletNav = document.querySelector(".tablet-nav");
+  const menuImg = document.querySelector(".tablet-menu-btn img");
+
+  if (!menuBtn || !tabletNav || !menuImg) return;
+
+  menuBtn.addEventListener("click", () => {
+    tabletNav.classList.toggle("is-active");
+
+    const isOpen = tabletNav.classList.contains("is-active");
+
+    menuImg.src = isOpen
+      ? "image/sec01/close.png"
+      : "image/sec01/menubar.png";
+
+    menuImg.alt = isOpen ? "close" : "menu";
+  });
+})();
+
 // sec02 글씨 나타나기
 const el = document.querySelector(".reveal-sec02");
 
@@ -144,7 +165,8 @@ $(".tab_list").click(function(e){
   }, 50);
 });
 
-// sec03 - 모바일 스와이퍼
+// sec03 - 태블릿 스와이퍼
+// sec03 - 태블릿/모바일 스와이퍼
 let sec03Swiper = [];
 
 $(window).on("load", function () {
@@ -152,26 +174,41 @@ $(window).on("load", function () {
 });
 
 function initSec03Swiper() {
+  const isMobile = window.innerWidth <= 480;
   const isTablet = window.innerWidth <= 768;
 
   $(".sec03 .menu.swiper").each(function(index, el) {
+
     if (isTablet) {
+
       if (!el.swiper) {
+
         sec03Swiper[index] = new Swiper(el, {
-          slidesPerView: 2,
-          spaceBetween: 12,
+          slidesPerView: isMobile ? 1 : 2,
+          spaceBetween: isMobile ? 10 : 12,
           speed: 500,
+
           observer: true,
           observeParents: true,
         });
+
       } else {
+
+        el.swiper.params.slidesPerView = isMobile ? 1 : 2;
+        el.swiper.params.spaceBetween = isMobile ? 10 : 12;
+
         el.swiper.update();
+
       }
+
     } else {
+
       if (el.swiper) {
         el.swiper.destroy(true, true);
       }
+
     }
+
   });
 }
 
