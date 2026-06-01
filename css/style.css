@@ -812,6 +812,25 @@ left: 0;
   line-height: 23px;
 }
 
+/* sec05 - PC에서는 swiper 구조 무력화 */
+.sec05 .right.swiper {
+  overflow: visible;
+}
+
+.sec05 .right .swiper-wrapper {
+  display: flex;
+  flex-direction: column;
+}
+
+.sec05 .right .swiper-slide {
+  width: auto !important;
+  flex-shrink: 1;
+}
+
+.sec05 .right .swiper-pagination {
+  display: none;
+}
+
 /* sec06 */
 .sec06 {
   background-color: #FBF9F6;
@@ -1230,6 +1249,10 @@ left: 0;
     cursor: pointer;
   }
 
+  .sec01 header .tablet-nav {
+    display: flex;
+  }
+
   .sec01 .tablet-nav {
     position: fixed;
     top: 70px;
@@ -1283,6 +1306,14 @@ left: 0;
     padding: 0 40px;
     height: 100%;
     gap: 15px;
+  }
+
+  body.is-lock {
+    overflow: hidden;
+  }
+
+  .sec01 header.menu-open {
+    background-color: #F5F0EA;
   }
 
   .sec .title {
@@ -1493,6 +1524,23 @@ left: 0;
     position: relative;
   }
 
+  .sec05 .right.swiper {
+    overflow: hidden;
+  }
+
+  .sec05 .right .swiper-wrapper {
+    flex-direction: row;
+  }
+
+  .sec05 .right .swiper-slide {
+    width: 100% !important;
+    flex-shrink: 0;
+  }
+
+  .sec05 .right .swiper-pagination {
+    display: flex;
+  }
+
   .sec05 .right .con {
     flex-direction: column;
     align-items: center;
@@ -1540,6 +1588,7 @@ left: 0;
     border-radius: 999px;
     background-color: #E80A4D;
   }
+
 
   .sec06 {
     padding: 80px 0;
@@ -1757,6 +1806,14 @@ left: 0;
   .sec01 header .tablet-menu a > img, 
   .sec01 header .tablet-menu button > img {
     height: 15px;
+  }
+
+  .sec01 .tablet-nav ul {
+    gap: 30px;
+  }
+
+  .sec01 .tablet-nav a {
+    font-size: 16px;
   }
 
   .sec .title {

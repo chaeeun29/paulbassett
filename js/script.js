@@ -68,6 +68,11 @@ const hero = new Swiper(".heroSwiper", {
   simulateTouch: true,
   allowTouchMove: true,
 
+  autoplay: {
+    delay: 3000,
+    disableOnInteraction: false,
+  },
+
   pagination: {
     el: ".swiper-pagination",
     clickable: true
@@ -115,19 +120,34 @@ function hideAllText(slides) {
   const menuBtn = document.querySelector(".tablet-menu-btn");
   const tabletNav = document.querySelector(".tablet-nav");
   const menuImg = document.querySelector(".tablet-menu-btn img");
+  const header = document.querySelector(".sec01 header");
 
-  if (!menuBtn || !tabletNav || !menuImg) return;
+  if (!menuBtn || !tabletNav || !menuImg || !header) return;
 
   menuBtn.addEventListener("click", () => {
     tabletNav.classList.toggle("is-active");
 
     const isOpen = tabletNav.classList.contains("is-active");
 
+    document.body.classList.toggle("is-lock", isOpen);
+    header.classList.toggle("menu-open", isOpen);
+
     menuImg.src = isOpen
       ? "image/sec01/close.png"
       : "image/sec01/menubar.png";
 
     menuImg.alt = isOpen ? "close" : "menu";
+  });
+
+  tabletNav.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", () => {
+      tabletNav.classList.remove("is-active");
+      document.body.classList.remove("is-lock");
+      header.classList.remove("menu-open");
+
+      menuImg.src = "image/sec01/menubar.png";
+      menuImg.alt = "menu";
+    });
   });
 })();
 
