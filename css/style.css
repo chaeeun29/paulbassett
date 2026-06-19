@@ -905,6 +905,10 @@ left: 0;
 }
 
 /* sec07 */
+.sec07 .space {
+  display: none;
+}
+
 .sec07 {
   background-color: #FBF9F6;
   padding: 100px 260px;
@@ -1215,9 +1219,13 @@ left: 0;
     max-width: 768px;
 
     padding: 0 40px;
-    height: 70px;
+    height: 72px;
     box-sizing: border-box;
     overflow: hidden;
+  }
+
+  .sec01 header.is-shrink{
+    height: 72px;
   }
 
   .sec01 header a > img {
@@ -1791,8 +1799,13 @@ left: 0;
   }
 
   .sec01 header {
+    height: 64px;
     max-width: 640px;
     padding: 0 24px;
+  }
+
+  .sec01 header.is-shrink{
+    height: 64px;
   }
 
   .sec01 header a > img {
@@ -1850,7 +1863,7 @@ left: 0;
   }
 
   .sec02 .con {
-    padding: 80px 24px;
+    padding: 120px 24px;
   }
 
   .sec02 .txt .line {
@@ -1870,7 +1883,7 @@ left: 0;
   }
 
   .sec03 {
-    padding: 80px 24px;
+    padding: 60px 24px;
   }
 
   .sec03 .category > ul > li > a {
@@ -1888,6 +1901,10 @@ left: 0;
 
   .sec03 .suit20 {
     font-size: 14px;
+  }
+
+  .sec04 {
+    padding: 60px 0;
   }
 
   .sec04 .text-box {
@@ -1954,11 +1971,11 @@ left: 0;
 
   .sec04 .ice_item .txt p {
     font-size: 12px;
-    line-height: 15px;
+    line-height: 16px;
   }
 
   .sec05 {
-    padding: 80px 24px;
+    padding: 60px 24px;
     gap: 28px;
   }
 
@@ -1990,6 +2007,10 @@ left: 0;
     transform: translateY(-5px);
   }
 
+  .sec06 {
+    padding: 60px 0;
+  }
+
   .sec06 .con {
     gap: 10px;
   }
@@ -2007,6 +2028,10 @@ left: 0;
     gap: 10px;
   }
 
+  .sec07 {
+    padding: 60px 12px;
+  }
+
   .sec07 > .event-list {
     display: flex;
     flex-direction: column;
@@ -2016,6 +2041,10 @@ left: 0;
     display: flex;
     flex-direction: row;
     justify-content: space-between;
+  }
+
+  .sec07 > .event-list > li > a {
+    padding: 20px 12px;
   }
 
   .sec07 .more-box {
@@ -2030,9 +2059,18 @@ left: 0;
     font-size: 13px;
   }
 
+  .sec07 .space {
+    display: block;
+  }
+
   .sec08 {
+    padding: 60px 0;
     flex-direction: column;
     gap: 20px;
+  }
+
+  .sec09 {
+    padding: 40px 24px 0 24px;
   }
 
   .sec09 footer {
