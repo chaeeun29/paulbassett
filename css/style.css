@@ -1612,6 +1612,7 @@ left: 0;
   /* 패딩 재정의 */
   .sec01 .con {
     padding: 0 60px;
+    bottom: 85px;
   }
 
   .sec03,
@@ -1678,12 +1679,12 @@ left: 0;
 
   .sec01 .tablet-nav {
     position: fixed;
-    top: 70px;
+    top: 72px;
     left: 0;
 
     width: 100%;
-    max-width: 768px;
-    height: calc(100vh - 70px);
+    height: calc(100vh - 72px);
+    overflow-y: auto;
 
     background-color: #F5F0EA;
     color: #3E2A2F;
@@ -1739,7 +1740,6 @@ left: 0;
 
     padding: 0 40px;
     box-sizing: border-box;
-    overflow: hidden;
   }
 
   .sec01 {
@@ -2265,6 +2265,11 @@ left: 0;
 
   .sec01 .tablet-nav a {
     font-size: 16px;
+  }
+
+  .sec01 .tablet-nav {
+    top: 64px;
+    height: calc(100vh - 64px);
   }
 
   .sec .title {
