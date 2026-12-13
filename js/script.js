@@ -195,7 +195,7 @@ $(window).on("load", function () {
 
 function initSec03Swiper() {
   const isMobile = window.innerWidth <= 480;
-  const isTablet = window.innerWidth <= 768;
+  const isTablet = window.innerWidth <= 1024;
 
   $(".sec03 .menu.swiper").each(function(index, el) {
 
@@ -294,7 +294,7 @@ document.addEventListener("DOMContentLoaded", () => {
 let sec05Swiper = null;
 
 function initSec05Swiper() {
-  const isTablet = window.innerWidth <= 768;
+  const isTablet = window.innerWidth <= 1024;
 
   if (isTablet && !sec05Swiper) {
     sec05Swiper = new Swiper(".sec05 .right.swiper", {
