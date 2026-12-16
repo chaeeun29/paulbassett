@@ -922,6 +922,8 @@ left: 0;
     left: 50%;
     transform: translate(-50%, -50%);
     display: none;
+
+    font-family: 'Suit', sans-serif;
 }
 
 .sec06 .more:hover {
@@ -1909,7 +1911,7 @@ left: 0;
   .sec06 .more {
     display: flex;
     position: static;
-   inset: auto  ;
+    inset: auto  ;
     transform: none;
     font-size: 12px;
     padding: 12px 15px;
